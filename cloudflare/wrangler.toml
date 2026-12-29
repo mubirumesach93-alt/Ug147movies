@@ -1,0 +1,12 @@
+name = "ug147movies-r2-upload"
+main = "worker.js"
+compatibility_date = "2026-12-29"
+
+[[r2_buckets]]
+binding = "MOVIE_BUCKET"
+bucket_name = "ug147movies-videos"
+
+[vars]
+APP_ORIGIN = "https://ug147movies.vercel.app"
+SUPABASE_URL = "https://ulczalymemwrgfbuxgfm.supabase.co"
+SUPABASE_ANON_KEY = "sb_publishable_LNb281v5og_PLIDUk8mbqQ_FzfPJo-2"
